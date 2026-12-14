@@ -26,5 +26,7 @@ signed main() {
 		}
 		else {
 			int x; cin >> x;
-
+			sleepingcats.erase(x);
+		}
+	}
 }
