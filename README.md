@@ -2,6 +2,10 @@
 
 Solutions (some partial, some complete) for the Singapore NOI training website, CodeBreaker!
 
+Some of them are partial, some of them have nothing to do with a problem, and some are just partial solutions (some so partial that they literally are empty main functions). However, plz dont steal these for free answer. They are REFERENCEs.
+
+This repository is neither endorsed by, prepared by, related to nor shat on by the codebreaker admins.
+
 ## Legal crap
 
 This is free and unencumbered software released into the public domain.
@@ -34,6 +38,12 @@ For more information, please refer to <https://unlicense.org>
 I AM THE ~~GREATEST~~ WORST PROGRAMMER OF ALL TIME!!!!!!!!!!!!!!!!!!!!!!!!!
 
 My name is 後藤ひとり, a member of 結束バンド, a ~~popular~~ mid band, based in Tokyo~!
+
+後藤ひとりです。東京からの~~人気~~不人気バンド、結束バンドのメンバーです！パチパチパ！！！
+
+＊P.S.本リポジトリは、『ぼっち・ざ・ろっく！』の制作者や、同作品のアニメ等の制作関係者とは一切関係がなく、提携もしておらず、また推奨も受けておりません。
+
+Buy concert tickets here: [scam website](http://localhost/)
 
 Or not.
 
