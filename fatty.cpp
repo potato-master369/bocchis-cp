@@ -1,18 +1,42 @@
+
 #include <bits/stdc++.h>
 using namespace std;
 #define int long long
-signed main(void) {
-  int n, x; cin >> n >> x;
-  vector<pair<int, int>> stuff(n);
-  for (auto &x: stuff)
-	  cin >> x.second;
-  for (auto &x: stuff)
-	  cin >> x.first;
-  sort(stuff.begin(), stuff.end());
-  int ans = 0;
-  for (int i = 1; i <= x; ++i) {
-    auto it = lower_bound(stuff.begin(), stuff.end(), make_pair(i, numeric_limits<int>::min()));
-    ans += it->second;
-  }
-  cout << ans;
+
+int32_t main() {
+    ios_base::sync_with_stdio(0);
+    cin.tie(0);
+    cout.tie(0);
+    
+    int n;
+    cin >> n;
+    
+    int m;
+    cin >> m;
+    
+    vector<int> c(n);
+    for (int i = 0; i < n; ++i) {
+		cin >> c[i];
+	}
+	
+	vector<int> t(n);
+	for (int i = 0; i < n; ++i) {
+		cin >> t[i];
+	}
+	
+	vector<int> mini(m+1 , 1e18);
+	
+	for (int i = 0; i < n; ++i) {
+		mini[t[i]] = min(mini[t[i]],c[i]);
+	}
+	
+	int sum = 0;
+	
+	for (int i = 1; i <= m; ++i) {
+		sum += mini[i];
+	}
+	
+	cout << sum;
+	
+    
 }
